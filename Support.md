@@ -9,8 +9,10 @@
 
 ### For Firefox
 
-1. Undefined
+1. Click the lock in the top left corner.
+2. Click the arrow next to the section where it says the connection is not secure
+3. Click the button labeled "Disable protection for now"
 
 ### For Chrome
 
-1. Undefined
+Undefined
